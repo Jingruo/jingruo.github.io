@@ -37,7 +37,7 @@ Yong Lin, Shange Tang, Bohan Lyu, Ziran Yang, Jui-Hui Chung, Haoyu Zhao, Lai Jia
 
 **Jingruo Sun**, Zachary Frangella, and Madeleine Udell
 
-**SIAM Journal on Mathematics of Data Science (SIMODS) · Accepted**
+**SIAM Journal on Mathematics of Data Science (SIMODS), 2026**
 
 [arXiv](https://arxiv.org/abs/2501.15941) · [Code](https://github.com/udellgroup/sapphire)
 
